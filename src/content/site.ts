@@ -68,18 +68,26 @@ export const PROJECTS: Project[] = [
     accent: "#C2334A",
     type: { en: "Online shop", fr: "Boutique en ligne" },
     summary: {
-      en: "An online shop for Cerise, a fictive t-shirt brand: two t-shirts on a single rack. Built from scratch, without Shopify.",
-      fr: "Une boutique en ligne pour Cerise, une marque fictive de t-shirts : deux t-shirts, un seul portant. Codée de A à Z, sans Shopify.",
+      en: "An online shop for Cerise, a fictive brand of t\u2011shirts embroidered with a cherry: two t\u2011shirts on a single rack. Built from scratch, without Shopify.",
+      fr: "Une boutique en ligne pour Cerise, une marque fictive de t\u2011shirts brodés d’une cerise\u00a0: deux t\u2011shirts, un seul portant. Codée de A à Z, sans Shopify.",
     },
     facts: {
-      en: ["The collection hangs on a clothes rack", "Front and back views, sizes and a cart"],
-      fr: ["La collection présentée sur un portant", "Vue de face et de dos, tailles et panier"],
+      en: [
+        "The t\u2011shirts hang in profile on a shop rack",
+        "On hover, a t\u2011shirt turns towards you in 3D, on real photos",
+        "Click to bring it forward and flip it front and back",
+      ],
+      fr: [
+        "Les t\u2011shirts pendent de profil sur le portant d’une boutique",
+        "Au survol, un t\u2011shirt se tourne vers vous en 3D, sur les vraies photos",
+        "Un clic l’amène au centre, à retourner face et dos",
+      ],
     },
-    stack: [],
+    stack: ["HTML", "CSS", "JavaScript", "Python"],
     video: "/work/cerise.mp4",
     poster: "/work/cerise.webp",
     tiktok: "https://www.tiktok.com/@learnwithmehdi5/video/7718818607848852756",
-    github: "",
+    github: "https://github.com/mehdikhochman/cerise-ecom",
   },
 ];
 
